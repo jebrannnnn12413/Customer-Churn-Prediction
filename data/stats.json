@@ -1,0 +1,39 @@
+{
+  "total_customers": 7032,
+  "churn_rate": 26.6,
+  "accuracy": 79.39,
+  "avg_tenure_no": 37.7,
+  "avg_tenure_yes": 18.0,
+  "avg_mc_no": 61.31,
+  "avg_mc_yes": 74.44,
+  "best_model": "Logistic Regression",
+  "best_acc": 79.39,
+  "lr_acc": 79.39,
+  "knn_acc": 74.84,
+  "dt_acc": 77.83,
+  "n_clusters": 3,
+  "cluster_names": [
+    "Short tenure",
+    "Mid tenure",
+    "Long tenure"
+  ],
+  "cluster_churn": {
+    "Short tenure": 47.7,
+    "Mid tenure": 12.4,
+    "Long tenure": 15.7
+  },
+  "classifiers": {
+    "Logistic Regression": {
+      "accuracy_pct": 79.39,
+      "churn_f1_pct": 59.27
+    },
+    "K-Nearest Neighbors": {
+      "accuracy_pct": 74.84,
+      "churn_f1_pct": 53.05
+    },
+    "Decision Tree": {
+      "accuracy_pct": 77.83,
+      "churn_f1_pct": 55.17
+    }
+  }
+}
